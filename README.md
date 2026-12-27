@@ -1,6 +1,6 @@
 # NeuroFlex Core public site
 
-[Visit NeuroFlex Core](https://sh4un-dot-com.github.io/neuroflex-core/)
+[Visit NeuroFlex Core](https://akitalabsinc.github.io/neuroflex-core/)
 
 The public football reaction training site and its two coaching guides are plain HTML and CSS. GitHub Pages publishes the root of the main branch. Open the site locally with `python -m http.server 8000` from this directory.
 

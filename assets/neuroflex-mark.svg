@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">NeuroFlex Core directional N mark</title>
+  <rect width="64" height="64" rx="14" fill="#D9F87B"/>
+  <path fill="#131B14" d="M9 51 19 17h9l11 18 4-12-7-2 15-11 6 17-6-2-7 26h-9L24 32l-6 19Z"/>
+</svg>

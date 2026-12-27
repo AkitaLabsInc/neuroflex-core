@@ -3,18 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Football Reaction Training System | NeuroFlex Core</title>
-  <meta name="description" content="NeuroFlex Core is a football reaction trainer with randomized LED cues, a sideline coach console, and session logs for reactive agility and go/no-go drills.">
+  <title>Football Reaction Training for Teams &amp; Players | NeuroFlex Core</title>
+  <meta name="description" content="NeuroFlex Core is the football reaction training system for coaches and players. Run LED reactive agility and go/no-go drills for NCAA, NFL, CFL and minor leagues.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#131b14">
   <link rel="canonical" href="https://akitalabsinc.github.io/neuroflex-core/">
   <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="alternate" type="text/plain" title="NeuroFlex Core product reference" href="llms.txt">
   <link rel="preload" href="assets/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NeuroFlex Core">
-  <meta property="og:title" content="Train the first move with NeuroFlex Core">
-  <meta property="og:description" content="A football reaction trainer that pairs randomized LED cues with a sideline coach console.">
+  <meta property="og:title" content="NeuroFlex Core | The solution for football reaction training">
+  <meta property="og:description" content="Run reactive agility, change-of-direction, and go/no-go drills with randomized LED cues and a sideline coach console.">
   <meta property="og:url" content="https://akitalabsinc.github.io/neuroflex-core/">
   <meta property="og:image" content="https://akitalabsinc.github.io/neuroflex-core/assets/neuroflex-social.jpg">
   <meta property="og:image:width" content="1200">
@@ -29,14 +30,20 @@
         "@type": "WebSite",
         "@id": "https://akitalabsinc.github.io/neuroflex-core/#website",
         "name": "NeuroFlex Core",
-        "url": "https://akitalabsinc.github.io/neuroflex-core/"
+        "url": "https://akitalabsinc.github.io/neuroflex-core/",
+        "publisher": {
+          "@id": "https://akitalabsinc.github.io/neuroflex-core/#publisher"
+        },
+        "about": {
+          "@id": "https://akitalabsinc.github.io/neuroflex-core/#brand"
+        }
       },
       {
         "@type": "WebPage",
         "@id": "https://akitalabsinc.github.io/neuroflex-core/#webpage",
-        "name": "Football Reaction Training System | NeuroFlex Core",
+        "name": "Football Reaction Training for Teams & Players | NeuroFlex Core",
         "url": "https://akitalabsinc.github.io/neuroflex-core/",
-        "description": "Football reaction training system with a 128 × 64 LED display, randomized cues, a local Wi-Fi coach console, and session logs.",
+        "description": "Football reaction training system for coaches and players. Run randomized LED cue drills, coach sessions over local Wi-Fi, and review reaction times and false starts.",
         "isPartOf": {
           "@id": "https://akitalabsinc.github.io/neuroflex-core/#website"
         },
@@ -48,6 +55,25 @@
           "@type": "ImageObject",
           "url": "https://akitalabsinc.github.io/neuroflex-core/assets/neuroflex-led-trainer.webp"
         }
+      },
+      {
+        "@type": "Brand",
+        "@id": "https://akitalabsinc.github.io/neuroflex-core/#brand",
+        "name": "NeuroFlex Core",
+        "url": "https://akitalabsinc.github.io/neuroflex-core/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://akitalabsinc.github.io/neuroflex-core/assets/neuroflex-mark.svg",
+          "width": 256,
+          "height": 256
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://akitalabsinc.github.io/neuroflex-core/#publisher",
+        "name": "Akita Labs Inc.",
+        "url": "https://www.akitalabs.ca/",
+        "email": "info@akitalabs.ca"
       }
     ]
   }
@@ -58,12 +84,12 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="./" aria-label="NeuroFlex Core home">
-        <img src="assets/favicon.png" width="36" height="36" alt="">
-        <span>NeuroFlex <small>Core</small></span>
+        <img src="assets/neuroflex-logo.svg" width="578" height="120" alt="">
       </a>
       <nav class="site-nav" aria-label="Main">
         <a href="#system">The system</a>
-        <a href="#drills">Training drills</a>
+        <a href="football-training-programs/">Teams</a>
+        <a href="#drills">Drill guides</a>
         <a href="#faq">FAQ</a>
       </nav>
       <a class="header-contact" href="#contact">Contact <span class="arrow" aria-hidden="true"></span></a>
@@ -83,7 +109,7 @@
         <div class="hero-copy">
           <p class="kicker">Football reaction training</p>
           <h1 id="hero-title">Train the<br><em>first move.</em></h1>
-          <p class="hero-description">NeuroFlex Core puts a decision into every rep. Athletes read randomized LED cues while you run directional cuts and go/no-go drills from the sideline.</p>
+          <p class="hero-description"><strong>The solution for football reaction training.</strong> Run randomized LED cues, reactive agility drills, and go/no-go reps from a sideline phone.</p>
           <div class="hero-actions">
             <a class="button" href="#contact">Ask about a demo <span class="arrow" aria-hidden="true"></span></a>
             <a class="text-link" href="#system">See how it works <span class="down-arrow" aria-hidden="true"></span></a>
@@ -115,7 +141,7 @@
             </div>
             <div>
               <dt>Review each rep</dt>
-              <dd>See the cue log, hits, and false starts. Capture reaction times with Mark RT or an optional trigger, then export the session.</dd>
+              <dd>See the cue log, hits, and false starts. Record coach-timed reactions with Mark RT or use a compatible optional trigger. Export session data as CSV or JSON.</dd>
             </div>
           </dl>
         </div>
@@ -125,6 +151,30 @@
           </div>
           <figcaption>Coach console with sample session data</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <section class="programs section" id="teams" aria-labelledby="teams-title">
+      <div class="wrap programs-grid">
+        <div>
+          <h2 id="teams-title">Built for football programs.</h2>
+          <p class="section-lede">Set up a position-station drill for a team or run an individual session with a coach or training partner.</p>
+          <a class="text-link" href="football-training-programs/">Find a setup for your team <span class="arrow" aria-hidden="true"></span></a>
+        </div>
+        <dl class="program-levels">
+          <div>
+            <dt>NCAA and NFL</dt>
+            <dd>Give receivers a route-break cue, defensive backs a drive-or-hold read, or linemen a first-step decision during position periods.</dd>
+          </div>
+          <div>
+            <dt>CFL and Canadian football</dt>
+            <dd>Build a read into slotback motion and give defensive halfbacks a cue for a directional fit or hold.</dd>
+          </div>
+          <div>
+            <dt>Minor leagues and player development</dt>
+            <dd>Start with one movement rule and a short set. Keep the setup consistent as athletes rotate or return for their next session.</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
@@ -171,7 +221,11 @@
           </details>
           <details>
             <summary>How are reaction times recorded?</summary>
-            <p>A coach can tap Mark RT when the athlete moves, or use a compatible optional trigger. The session log shows recorded reaction times and cue outcomes, and supports CSV and JSON exports.</p>
+            <p>A coach can tap Mark RT when the athlete moves, or use a compatible optional trigger. Coach-timed readings include the operator’s response time. The session log shows recorded times and cue outcomes and supports CSV and JSON exports.</p>
+          </details>
+          <details>
+            <summary>Can an individual player use NeuroFlex Core?</summary>
+            <p>Yes. Have a coach or training partner run the phone console while you face the LED panel. Agree on the movement rule before the set and review your responses together afterward.</p>
           </details>
           <details>
             <summary>What can the athlete react to?</summary>
@@ -203,12 +257,12 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <a class="brand" href="./" aria-label="NeuroFlex Core home">
-        <img src="assets/favicon.png" width="33" height="33" alt="">
-        <span>NeuroFlex <small>Core</small></span>
+        <img src="assets/neuroflex-logo.svg" width="578" height="120" alt="">
       </a>
       <nav aria-label="Footer">
         <a href="#system">The system</a>
-        <a href="#drills">Training drills</a>
+        <a href="football-training-programs/">Teams</a>
+        <a href="#drills">Drill guides</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>

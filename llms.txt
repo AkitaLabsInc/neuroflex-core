@@ -1,0 +1,15 @@
+# NeuroFlex Core
+
+> NeuroFlex Core is a football reaction training system from Akita Labs Inc. It combines randomized LED cues, a browser-based sideline coach console, and a session log for reactive agility, change-of-direction, and go/no-go drills.
+
+Coaches can run 15 training modes from a phone over the pod’s local Wi-Fi. The 128 × 64 LED panel shows arrows, red no-go X cues, colored words, or numbers. The coach console records cue outcomes and exports CSV or JSON. Record reaction times with Mark RT or a compatible optional trigger. Mark RT includes the operator’s response time.
+
+The drill setups are intended for NCAA, NFL, CFL, Canadian university, junior, minor-league, and player-development programs. Individual players can work with a coach or training partner who runs the console.
+
+## Product and training guides
+
+- [NeuroFlex Core overview](https://akitalabsinc.github.io/neuroflex-core/): Product features, screenshots, and demo inquiries.
+- [Football training programs](https://akitalabsinc.github.io/neuroflex-core/football-training-programs/): Position periods, motion drills, team stations, and individual sessions.
+- [American football reaction drills](https://akitalabsinc.github.io/neuroflex-core/football-reaction-drills/): Receiver breaks, defensive back reads, and snap discipline.
+- [Canadian football reaction drills](https://akitalabsinc.github.io/neuroflex-core/canadian-football-reaction-drills/): Slotback waggle, halfback fits, and hurry-up cue work.
+- [Contact Akita Labs](https://akitalabsinc.github.io/neuroflex-core/#contact): Team, player, and facility inquiries.
